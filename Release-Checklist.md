@@ -3,7 +3,7 @@
 1. create a release commit
 2. create git tag
 3. push the created commit and tag into git repository.
-6. go to https://github.com/abrt/will-crash/releases, draft a new release using the most recent tag (the one that you just pushed) and attach `will-crash-X.Y.Z.tar.gz` that was generated when you ran `./create-src-tarball.sh`
+6. go to https://github.com/abrt/will-crash/releases, draft a new release using the most recent tag (the one that you just pushed) and attach `will-crash-X.Y.Z.tar.gz` that was generated when you ran `tito build --tgz`
   
 Example:
 
