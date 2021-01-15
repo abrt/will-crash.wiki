@@ -9,7 +9,7 @@ Example:
 
 1. `$ tito tag --use-version=X.Y.Z`
 2. `$ git push --follow-tags origin master`
-3. `$ ./create-src-tarball.sh`
+3. `$ tito build --tgz`
 
 `X.Y.Z` is the new version number according to the [semantic versioning](https://semver.org) system.
 
